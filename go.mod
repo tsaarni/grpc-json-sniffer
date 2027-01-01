@@ -3,7 +3,7 @@ module github.com/tsaarni/grpc-json-sniffer
 go 1.27
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.17
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
 )
